@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""The cat has promoted the alarm clock to pillow.
+"""Guard: render stays a valid PNG within 1024x1024 and 1 MiB.
+
+The cat has promoted the alarm clock to pillow.
 
 A tiny red alarm clock is trapped under a huge orange cat's cheek.
 It is still ringing, blowing a trumpet at the cat, kicking, sweating
